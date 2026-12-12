@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Toychoq app icon (DESIGN.md 2.1): the foal-knight mark on Firuza to'q, an abr band in
+       Firuza across the bottom 12%. Full bleed; the mark sits inside the central 60%, so the
+       same drawing is safe as a maskable icon (safe zone: circle of 80%). -->
+  <rect width="512" height="512" fill="#0B6E78"/>
+  <rect y="451" width="512" height="61" fill="#14B8B0"/>
+  <path d="M0 496 L21 466 L43 496 L64 466 L85 496 L107 466 L128 496 L149 466 L171 496 L192 466 L213 496 L235 466 L256 496 L277 466 L299 496 L320 466 L341 496 L363 466 L384 496 L405 466 L427 496 L448 466 L469 496 L491 466 L512 496" fill="none" stroke="#0B6E78" stroke-width="9" stroke-linejoin="round"/>
+  <g transform="translate(256 236) scale(3.3) translate(-50 -51)">
+    <circle cx="41" cy="27" r="6" fill="#1D3A8F"/>
+    <circle cx="33" cy="39" r="6" fill="#1D3A8F"/>
+    <circle cx="30" cy="52" r="6" fill="#1D3A8F"/>
+    <path d="M68 74C68 60 60 54 56 46L66 50C72 52 76 46 72 40L58 24L54 12L46 22C32 28 26 46 30 74Z" fill="#F2A154"/>
+    <path d="M54 12L51 21L56 24Z" fill="#D9843A"/>
+    <ellipse cx="70" cy="45" rx="5" ry="4" fill="#FFE3BC" transform="rotate(30 70 45)"/>
+    <circle cx="60" cy="34" r="2.6" fill="#2A1D12"/>
+    <circle cx="60.9" cy="33.1" r="0.9" fill="#FFFFFF"/>
+    <path d="M50 25 Q51 29 55 30 Q51 31 50 35 Q49 31 45 30 Q49 29 50 25 Z" fill="#FFFDF5"/>
+    <rect x="28" y="74" width="44" height="6" rx="3" fill="#FFE3BC"/>
+    <path d="M22 90L78 90L78 84Q78 80 74 80L26 80Q22 80 22 84Z" fill="#FFF8EA"/>
+  </g>
+</svg>

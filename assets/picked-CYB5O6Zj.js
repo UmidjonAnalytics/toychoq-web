@@ -1,0 +1,1 @@
+var e=`toychoq:picked`,t=!1;function n(){try{return globalThis.sessionStorage??null}catch{return null}}function r(){if(t)return!0;try{return n()?.getItem(e)===`1`}catch{return!1}}function i(){t=!0;try{n()?.setItem(e,`1`)}catch{}}function a(e,t=r()){return e>1&&!t}export{i as n,a as r,r as t};
